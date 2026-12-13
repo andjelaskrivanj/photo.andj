@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt | Photo.andj</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">photo<span>.</span>andj</a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Početna</a></li>
+                <li><a href="fotografisanje.html">Fotografisanje</a></li>
+                <li><a href="kontakt.html" class="active">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="contact-section">
+
+            <div class="contact-info">
+                <p class="eyebrow">KONTAKT</p>
+                <h1>Hajde da stvorimo nešto <em>posebno.</em></h1>
+                <p>
+                    Imaš ideju za fotografisanje ili želiš
+                    da rezervišeš svoj termin? Pošalji mi poruku
+                    i zajedno ćemo osmisliti tvoje fotografije.
+                </p>
+
+                <div class="contact-details">
+                    <p><strong>Instagram</strong><br>@photo.andj</p>
+                    <p><strong>Lokacija</strong><br>Ruma – Novi Sad</p>
+                    <p><strong>E-mail</strong><br>photoandj@gmail.com</p>
+                </div>
+            </div>
+
+            <div class="contact-form-container">
+                <h2>Pošalji upit</h2>
+
+                <form action="mailto:photoandj@gmail.com" method="post" enctype="text/plain">
+
+                    <label for="name">Ime i prezime</label>
+                    <input type="text" id="name" name="Ime i prezime" placeholder="Unesi svoje ime" required>
+
+                    <label for="email">E-mail adresa</label>
+                    <input type="email" id="email" name="Email" placeholder="Unesi svoju e-mail adresu" required>
+
+                    <label for="service">Vrsta fotografisanja</label>
+                    <select id="service" name="Vrsta fotografisanja" required>
+                        <option value="">Izaberi uslugu</option>
+                        <option value="Portreti">Portretna fotografija</option>
+                        <option value="Dogadjaji">Fotografisanje događaja</option>
+                        <option value="Fashion">Fashion fotografija</option>
+                        <option value="Studio">Studijska fotografija</option>
+                        <option value="Drugo">Drugo</option>
+                    </select>
+
+                    <label for="message">Tvoja poruka</label>
+                    <textarea id="message" name="Poruka" rows="5" placeholder="Napiši mi nešto više o svojoj ideji..." required></textarea>
+
+                    <button type="submit" class="main-button">Pošalji poruku</button>
+
+                </form>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 photo.andj | Sva prava zadržana.</p>
+        <p>Fotografija sa emocijom.</p>
+    </footer>
+
+</body>
+</html>
